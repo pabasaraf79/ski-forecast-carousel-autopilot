@@ -1,11 +1,12 @@
 import json
+import os
 from datetime import datetime, timezone
 
 import pytest
 
-from conftest import FIXTURE, NOW, FakeGraph, graph_error
+from conftest import FIXTURE, NOW, ROOT, FakeGraph, graph_error
 from ski_autopilot.__main__ import main
-from ski_autopilot.config import Config, ConfigError
+from ski_autopilot.config import Config, ConfigError, load_dotenv
 from ski_autopilot.copywriter import CopyGenerationError, TemplateCopywriter
 from ski_autopilot.hosting import DryRunHost
 from ski_autopilot.instagram import DryRunInstagram, InstagramClient
@@ -195,6 +196,16 @@ def test_config_validation_and_required_settings():
         Config(approval_mode="maybe").validate()
     with pytest.raises(ConfigError, match="IG_ACCESS_TOKEN.*S3_BUCKET"):
         Config(ig_user_id="1").require_live_publish()
+
+
+def test_env_example_loads_into_a_valid_config(monkeypatch):
+    """Regression: the shipped example must work when copied to .env (no inline comments swallowed into values)."""
+    monkeypatch.setattr(os, "environ", {})
+    load_dotenv(ROOT / ".env.example")
+    cfg = Config.from_env()
+    cfg.validate()
+    assert (cfg.approval_mode, cfg.powder_min_in, cfg.max_forecast_age_hours, cfg.post_by) == ("approve", 2.0, 24.0, "07:00")
+    assert cfg.hashtags.startswith("#parkcity ") and cfg.hashtags.endswith("#powder") and cfg.copy_fallback is True
 
 
 def test_cli_dry_run_end_to_end(tmp_path, monkeypatch, capsys):
