@@ -1,0 +1,4 @@
+2026-12-02 06:45:39,904 WARNING no LLM key configured: using the deterministic template copy
+2026-12-02 06:45:39,908 INFO copy source: template
+
+RESULT: dry_run (2026-12-02) preview sent; waiting for approval

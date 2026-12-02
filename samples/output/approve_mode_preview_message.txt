@@ -1,0 +1,20 @@
+SUBJECT: [ski-forecast] Approve today's post? (2026-12-02)
+ATTACHMENT: contact_sheet.jpg
+
+A preview is ready and has NOT been posted.
+
+Caption:
+Park City ski forecast for Wed, Dec 2
+
+Storm arrives Fri. Best powder morning: Sat Dec 5 (2.6 in overnight).
+Today: 45F/32F, mostly cloudy, gusts up to 7 mph.
+New snow: 0 in (24 hours), 2.4 in (through Sat), 4.0 in (7 days).
+
+Data: NOAA/NWS. Not an official resort report.
+
+#parkcity #parkcityutah #skiutah #skiforecast #snowreport #powder
+
+Publish:  python -m ski_autopilot approve 2026-12-02
+Skip:     python -m ski_autopilot reject 2026-12-02
+
+Slides: out/2026-12-02

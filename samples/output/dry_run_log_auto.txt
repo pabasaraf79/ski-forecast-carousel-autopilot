@@ -1,0 +1,15 @@
+2026-12-02 06:45:39,403 WARNING no LLM key configured: using the deterministic template copy
+2026-12-02 06:45:39,408 INFO copy source: template
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_1.jpg is_carousel_item=true  -> child 1/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_2.jpg is_carousel_item=true  -> child 2/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_3.jpg is_carousel_item=true  -> child 3/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_4.jpg is_carousel_item=true  -> child 4/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_5.jpg is_carousel_item=true  -> child 5/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_6.jpg is_carousel_item=true  -> child 6/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_7.jpg is_carousel_item=true  -> child 7/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media image_url=https://cdn.example.invalid/2026-12-02/slide_8.jpg is_carousel_item=true  -> child 8/8
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media media_type=CAROUSEL children=<8 ids> caption=<339 chars>
+2026-12-02 06:45:39,708 INFO [dry-run] GET  /<carousel-container>?fields=status_code  -> FINISHED
+2026-12-02 06:45:39,708 INFO [dry-run] POST /<IG_USER_ID>/media_publish creation_id=DRY_RUN_CONTAINER
+
+RESULT: dry_run (2026-12-02) dry run complete
