@@ -38,7 +38,7 @@ Design decisions worth knowing about:
 
 ```bash
 pip install -r requirements.txt
-python -m pytest                       # 77 tests, all offline
+python -m pytest                       # 78 tests, all offline
 
 python -m ski_autopilot run --dry-run \
   --fixture samples/nws_gridpoint_SLC_113_169_captured_2026-12-02.json \
@@ -70,7 +70,7 @@ Being direct about this, because a demo that overstates itself is worse than non
 | --- | --- |
 | Forecast parsing and all derived numbers, against a **real NWS response** captured for Park City (the fixture in `samples/`). | A **live** post to a real Instagram account. No test account or token was available while building this. The API sequence, parameters and error codes follow Meta's documentation and are exercised against an in-memory fake that mimics its responses. |
 | The 8 slides render at 1080x1350 JPEG, under Instagram's 8 MB limit, and were inspected by eye (see the contact sheet). | A live call to the NWS API from the build environment (it was blocked there). The client code is tested with a scripted session; run `python -m ski_autopilot run --dry-run` without `--fixture` on your machine to confirm. |
-| Retries, auth-error fail-fast, idempotency, crash recovery, approve/auto, watchdog and the number guard (77 tests). Three safeguards were deliberately broken to confirm the tests catch it. | A real LLM call. The retry/validation loop is tested with mocked replies; the prompt in `prompts/` is a stand-in for your own. |
+| Retries, auth-error fail-fast, idempotency, crash recovery, approve/auto, watchdog and the number guard (78 tests). Three safeguards were deliberately broken to confirm the tests catch it. | A real LLM call. The retry/validation loop is tested with mocked replies; the prompt in `prompts/` is a stand-in for your own. |
 | | Token refresh. Tokens expire on a schedule set by Meta; the pipeline alerts on an expired token but does not refresh it automatically. |
 
 The first thing to do with real credentials is one real run (no `--dry-run`) in `approve` mode against a test account.
@@ -80,7 +80,7 @@ The first thing to do with real credentials is one real run (no `--dry-run`) in 
 ```
 ski_autopilot/   weather, facts, copywriter, render, hosting, instagram, notify, state, pipeline, CLI
 prompts/         system prompt for the LLM copywriter (replace with your own voice)
-tests/           77 offline tests
+tests/           78 offline tests
 samples/         captured NWS data and the real generated output
 docs/            HANDOFF.md (operating it) and MAKE_COM_MAPPING.md
 ```
