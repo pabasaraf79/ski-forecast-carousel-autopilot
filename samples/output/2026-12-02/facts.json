@@ -1,0 +1,99 @@
+{
+  "location": "Park City",
+  "today": "2026-12-02",
+  "updated_utc": "2026-12-01T18:31:23+00:00",
+  "grid": "SLC/113,169",
+  "elevation_ft": 6919,
+  "snow_24h_in": 0.0,
+  "snow_72h_in": 2.43,
+  "snow_7d_in": 4.0,
+  "powder_day": "Sat Dec 5",
+  "powder_in": 2.6,
+  "bluebird_day": "Tue Dec 8",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "label": "Wed Dec 2",
+      "high_f": 45,
+      "low_f": 32,
+      "snow_in": 0.0,
+      "pop_pct": 35,
+      "gust_mph": 7,
+      "wind_mph": 1,
+      "sky_pct": 77,
+      "sky": "Mostly cloudy"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Thu Dec 3",
+      "high_f": 43,
+      "low_f": 30,
+      "snow_in": 0.0,
+      "pop_pct": 2,
+      "gust_mph": 10,
+      "wind_mph": 1,
+      "sky_pct": 48,
+      "sky": "Partly cloudy"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Fri Dec 4",
+      "high_f": 40,
+      "low_f": 32,
+      "snow_in": 1.22,
+      "pop_pct": 93,
+      "gust_mph": 13,
+      "wind_mph": 3,
+      "sky_pct": 96,
+      "sky": "Overcast"
+    },
+    {
+      "date": "2026-12-05",
+      "label": "Sat Dec 5",
+      "high_f": 33,
+      "low_f": 27,
+      "snow_in": 2.7,
+      "pop_pct": 85,
+      "gust_mph": 13,
+      "wind_mph": 3,
+      "sky_pct": 89,
+      "sky": "Overcast"
+    },
+    {
+      "date": "2026-12-06",
+      "label": "Sun Dec 6",
+      "high_f": 32,
+      "low_f": 22,
+      "snow_in": 0.08,
+      "pop_pct": 19,
+      "gust_mph": 6,
+      "wind_mph": 1,
+      "sky_pct": 61,
+      "sky": "Partly cloudy"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "Mon Dec 7",
+      "high_f": 33,
+      "low_f": 18,
+      "snow_in": 0.0,
+      "pop_pct": 15,
+      "gust_mph": 6,
+      "wind_mph": 0,
+      "sky_pct": 48,
+      "sky": "Partly cloudy"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "Tue Dec 8",
+      "high_f": 31,
+      "low_f": 17,
+      "snow_in": 0.0,
+      "pop_pct": 11,
+      "gust_mph": 8,
+      "wind_mph": 1,
+      "sky_pct": 44,
+      "sky": "Partly cloudy"
+    }
+  ]
+}
